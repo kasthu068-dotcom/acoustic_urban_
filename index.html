@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Acoustic Urban Heat Mapping</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+    <h1>🌿 Acoustic Urban Heat Mapping</h1>
+
+    <div class="card">
+
+        <div class="input-box">
+            <input type="text" id="area" placeholder="📍 Area Name">
+        </div>
+
+        <div class="input-box">
+            <input type="number" id="temp" placeholder="🌡️ Temperature (°C)">
+        </div>
+
+        <div class="input-box">
+            <button onclick="startMic()">🎤 Start Sound Detection</button>
+            <p id="soundText">Sound Level: -- dB</p>
+        </div>
+
+        <button class="analyze-btn" onclick="analyze()">🚀 Analyze Area</button>
+    </div>
+
+    <div class="result">
+        <h3>📊 Result</h3>
+        <p id="heat"></p>
+        <p id="traffic"></p>
+        <p id="weather"></p>
+    </div>
+</div>
+<!-- 🗺️ MAP SECTION -->
+<h3>🗺️ Heat Map View</h3>
+<div id="map"></div>
+
+<!-- Leaflet CSS -->
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
